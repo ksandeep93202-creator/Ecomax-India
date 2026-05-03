@@ -192,7 +192,7 @@ body,html{
 }
 
 .shopping_cart{
-    background: url(imgbin-shopping-bags-trolleys-shopping-cart-logo-online-shop-H82qJZdWei7zCdavZSX6J5fh4-removebg-preview.png);
+    background: url(cart\ Logo.png);
     background-repeat: no-repeat;
     background-size: 60%;
     background-position: center;
@@ -209,7 +209,7 @@ body,html{
     transform: scale(1.1);
 }
 
-.shopping_cart::after{
+/* .shopping_cart::after{
     content: "";
     position: absolute;
     bottom: 30px;
@@ -224,7 +224,7 @@ body,html{
 
 .shopping_cart:hover::after{
     width: 70%;
-}
+} */
 
 
 
@@ -241,10 +241,10 @@ body,html{
 }
 
 .login_section{
-    height: 100px;
-    width: 100px;
+    height: 150px;
+    width: 150px;
     cursor: pointer;
-    background: url(pngtree-avatar-icon-profile-icon-member-login-vector-isolated-png-image_1978396-removebg-preview.png);
+    background: url(profile\ Logo.png);
     border-radius: 50%;
     background-repeat: no-repeat;
     background-position: center;
@@ -260,7 +260,7 @@ body,html{
     text-decoration: none;
 }
 
-.login_section::after{
+/* .login_section::after{
     content: "";
     position: absolute;
     bottom: 30px;
@@ -275,7 +275,7 @@ body,html{
 
 .login_section:hover::after{
     width: 70%;
-}
+} */
 
 
 
@@ -399,7 +399,7 @@ body,html{
     }
 
     ::placeholder{
-    color: #ff0059;
+    color: #fd3b7f;
     font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     }
 

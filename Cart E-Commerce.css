@@ -95,7 +95,7 @@ body,html{
 }
 
 .main_menu > ul > li a:hover{
-    background:#b50036;
+    background:#ff0059;
     box-shadow: 0 0 10px #ff0059, 0 0 30px #ff0059, 0 0 60px #ff0059;
     border-radius: 0 10px 0 10px;
     font-weight: 500;
@@ -203,7 +203,7 @@ body,html{
 }
 
 .shopping_cart{
-    background: url(imgbin-shopping-bags-trolleys-shopping-cart-logo-online-shop-H82qJZdWei7zCdavZSX6J5fh4-removebg-preview.png);
+    background: url(cart\ Logo.png);
     background-repeat: no-repeat;
     background-size: 60%;
     background-position: center;
@@ -220,7 +220,7 @@ body,html{
     transform: scale(1.1);
 }
 
-.shopping_cart::after{
+/* .shopping_cart::after{
     content: "";
     position: absolute;
     bottom: 30px;
@@ -235,7 +235,7 @@ body,html{
 
 .shopping_cart:hover::after{
     width: 70%;
-}
+} */
 
 
 
@@ -253,10 +253,10 @@ body,html{
 
 .login_section{
 
-    height: 100px;
-    width: 100px;
+    height: 150px;
+    width: 150px;
     cursor: pointer;
-    background: url(pngtree-avatar-icon-profile-icon-member-login-vector-isolated-png-image_1978396-removebg-preview.png);
+    background: url(profile\ Logo.png);
     border-radius: 50%;
     background-repeat: no-repeat;
     background-position: center;
@@ -272,7 +272,7 @@ body,html{
     transform: scale(1.1);
 }
 
-.login_section::after{
+/* .login_section::after{
     content: "";
     position: absolute;
     bottom: 30px;
@@ -287,7 +287,7 @@ body,html{
 
 .login_section:hover::after{
     width: 70%;
-}
+} */
 
 
 /* ======== EMPTY CART SECTION ========== */
